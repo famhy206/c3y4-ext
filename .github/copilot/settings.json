@@ -8,6 +8,8 @@
   }
  },
  "enabledPlugins": {
-  "c3y4-objplug@c3y4-extmkt": true
+  "c3y4-extplug@c3y4-extmkt": true,
+  "c3y4-objplug@c3y4-extmkt": true,
+  "c3y4-lspplug@c3y4-extmkt": true
  }
 }
