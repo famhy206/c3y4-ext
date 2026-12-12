@@ -1,0 +1,13 @@
+{
+ "extraKnownMarketplaces": {
+  "c3y4-extmkt": {
+   "source": {
+    "source": "github",
+    "repo": "ngonhuy-researcher/c3y4-extmkt"
+   }
+  }
+ },
+ "enabledPlugins": {
+  "c3y4-extplug@c3y4-extmkt": true
+ }
+}
